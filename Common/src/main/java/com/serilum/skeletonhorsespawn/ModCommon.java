@@ -1,7 +1,7 @@
 package com.serilum.skeletonhorsespawn;
 
-import com.natamus.collective.globalcallbacks.ConfigCallback;
-import com.natamus.collective.objects.SAMObject;
+import com.serilum.collective.globalcallbacks.ConfigCallback;
+import com.serilum.collective.objects.SAMObject;
 import com.serilum.skeletonhorsespawn.config.ConfigHandler;
 import com.serilum.skeletonhorsespawn.util.Reference;
 import net.minecraft.world.entity.EntityTypes;

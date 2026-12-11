@@ -1,7 +1,7 @@
 package com.serilum.skeletonhorsespawn;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.skeletonhorsespawn.forge.config.IntegrateForgeConfig;
 import com.serilum.skeletonhorsespawn.forge.events.ForgeSkeletonHorseEvent;
 import com.serilum.skeletonhorsespawn.util.Reference;

@@ -1,7 +1,7 @@
 package com.serilum.skeletonhorsespawn.events;
 
-import com.natamus.collective.functions.BlockPosFunctions;
-import com.natamus.collective.functions.HashMapFunctions;
+import com.serilum.collective.functions.BlockPosFunctions;
+import com.serilum.collective.functions.HashMapFunctions;
 import com.serilum.skeletonhorsespawn.config.ConfigHandler;
 import net.minecraft.core.BlockPos;
 import net.minecraft.server.level.ServerLevel;
